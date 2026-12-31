@@ -1,0 +1,207 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#080d18">
+  <meta name="description" content="Ensar's personal developer portfolio. Explore projects, skills and the journey of a passionate aspiring software developer.">
+  <title>Ensar | Developer Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="ambient ambient-one"></div>
+  <div class="ambient ambient-two"></div>
+
+  <header class="header">
+    <nav class="nav container" aria-label="Main navigation">
+      <a href="#home" class="logo">E<span>.</span></a>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">
+        <span></span><span></span>
+      </button>
+
+      <div class="nav-links" id="navLinks">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#journey">Journey</a>
+        <a href="#contact" class="nav-contact">Contact <span>↗</span></a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero container" id="home">
+      <div class="hero-content">
+        <div class="availability">
+          <span class="status-dot"></span>
+          STUDENT · ASPIRING DEVELOPER
+        </div>
+
+        <p class="eyebrow">HELLO, WORLD! I'M</p>
+        <h1>Ensar<span class="accent">.</span></h1>
+        <h2>Building ideas into <span>digital experiences.</span></h2>
+
+        <p class="hero-description">
+          I'm a student passionate about software development,
+          technology and learning how to create meaningful digital products.
+          This is where I share my work and progress.
+        </p>
+
+        <div class="hero-actions">
+          <a href="#projects" class="button button-primary">Explore my work <span>↗</span></a>
+          <a href="#about" class="button button-secondary">More about me</a>
+        </div>
+
+        <div class="hero-socials">
+          <a href="https://github.com/" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+          <span></span>
+          <a href="#contact">Get in touch ↗</a>
+        </div>
+      </div>
+
+      <div class="hero-visual" aria-label="Decorative code illustration">
+        <div class="visual-glow"></div>
+        <div class="code-card">
+          <div class="code-top">
+            <div class="window-dots"><i></i><i></i><i></i></div>
+            <span>developer.js</span>
+          </div>
+          <div class="code-body">
+            <p><span class="purple">const</span> developer = {</p>
+            <p class="indent"><span class="blue">name</span>: <span class="green">'Ensar'</span>,</p>
+            <p class="indent"><span class="blue">focus</span>: <span class="green">'Software'</span>,</p>
+            <p class="indent"><span class="blue">learning</span>: [</p>
+            <p class="indent double"><span class="green">'JavaScript'</span>,</p>
+            <p class="indent double"><span class="green">'Python'</span></p>
+            <p class="indent">],</p>
+            <p class="indent"><span class="blue">mindset</span>: <span class="green">'Always learning'</span></p>
+            <p>};</p>
+            <p class="code-comment">// The journey starts here.</p>
+            <p><span class="purple">while</span> (true) {</p>
+            <p class="indent">learn(); build(); improve();</p>
+            <p>}</p>
+          </div>
+        </div>
+        <div class="floating-tag tag-one">{" "} &lt;/&gt; Code</div>
+        <div class="floating-tag tag-two">✦ Always learning</div>
+      </div>
+    </section>
+
+    <section class="section container" id="about">
+      <div class="section-heading">
+        <p class="eyebrow">01 / INTRODUCTION</p>
+        <h2>A little <span>about me.</span></h2>
+      </div>
+      <div class="about-grid">
+        <div class="about-main">
+          <h3>Curiosity drives everything I build.</h3>
+          <p>
+            I'm an aspiring software developer who enjoys exploring
+            technology, solving problems and turning ideas into working projects.
+          </p>
+          <p>
+            I'm currently developing my skills in web development and Python.
+            I believe consistent learning, experimentation and patience
+            are essential to becoming a better developer.
+          </p>
+        </div>
+        <div class="about-note">
+          <span class="note-icon">✳</span>
+          <h3>My philosophy</h3>
+          <p>Stay curious. Keep building. Never stop improving.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section container" id="skills">
+      <div class="section-heading">
+        <p class="eyebrow">02 / WHAT I WORK WITH</p>
+        <h2>Skills & <span>technologies.</span></h2>
+        <p class="section-description">Technologies I'm currently learning and practicing.</p>
+      </div>
+      <div class="skills-grid">
+        <article class="skill-card">
+          <span class="skill-number">01</span>
+          <div class="skill-icon">🌐</div>
+          <h3>HTML</h3>
+          <p>Building structured web pages.</p>
+        </article>
+        <article class="skill-card">
+          <span class="skill-number">02</span>
+          <div class="skill-icon">🎨</div>
+          <h3>CSS</h3>
+          <p>Creating layouts and visual experiences.</p>
+        </article>
+        <article class="skill-card">
+          <span class="skill-number">03</span>
+          <div class="skill-icon">⚡</div>
+          <h3>JavaScript</h3>
+          <p>Learning interactive web development.</p>
+        </article>
+        <article class="skill-card">
+          <span class="skill-number">04</span>
+          <div class="skill-icon">🐍</div>
+          <h3>Python</h3>
+          <p>Exploring programming and problem solving.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section container" id="projects">
+      <div class="section-heading">
+        <p class="eyebrow">03 / SELECTED WORK</p>
+        <h2>Projects & <span>experiments.</span></h2>
+        <p class="section-description">A collection of things I've built and learned from.</p>
+      </div>
+      <div class="projects-empty">
+        <div class="empty-symbol">✳</div>
+        <h3>Something is being built.</h3>
+        <p>My first projects will appear here soon. Stay tuned for updates.</p>
+        <a href="https://github.com/" target="_blank" rel="noopener noreferrer">Explore my GitHub ↗</a>
+      </div>
+    </section>
+
+    <section class="section container" id="journey">
+      <div class="section-heading">
+        <p class="eyebrow">04 / THE PROCESS</p>
+        <h2>My learning <span>journey.</span></h2>
+      </div>
+      <div class="timeline">
+        <div class="timeline-item">
+          <span class="timeline-dot"></span>
+          <div><span class="timeline-date">CURRENT</span><h3>Building foundations</h3><p>Practicing programming, developing projects and improving my English.</p></div>
+        </div>
+        <div class="timeline-item">
+          <span class="timeline-dot"></span>
+          <div><span class="timeline-date">2027 – 2028</span><h3>Growing through projects</h3><p>Expanding my knowledge, documenting my work and building a stronger portfolio.</p></div>
+        </div>
+        <div class="timeline-item">
+          <span class="timeline-dot"></span>
+          <div><span class="timeline-date">2028 – 2029</span><h3>Looking ahead</h3><p>Preparing for future educational opportunities and new challenges.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact-section" id="contact">
+      <div class="container contact-inner">
+        <p class="eyebrow">05 / GET IN TOUCH</p>
+        <h2>Have an idea?<br><span>Let's connect.</span></h2>
+        <p>I'm always interested in learning, creating and exploring new ideas.</p>
+        <a class="button button-primary" href="https://github.com/" target="_blank" rel="noopener noreferrer">Find me on GitHub ↗</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer container">
+    <a href="#home" class="logo">E<span>.</span></a>
+    <p>Designed and built by Ensar.</p>
+    <p>© <span id="year">2026</span> Ensar. Keep learning.</p>
+  </footer>
+</body>
+</html>
